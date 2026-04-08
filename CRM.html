@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Biodata - MyData</title>
+    <style>
+        /* Reset dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-image: url('wet-astetik.jpg'); 
+            background-size: cover;        /* Foto menutup seluruh area */
+            background-position: center;   /* Foto tetap di tengah */
+            background-attachment: fixed;  /* Foto tidak ikut bergeser saat di-scroll */
+            background-repeat: no-repeat;  /* Foto tidak berulang (tile) */
+    
+}
+    
+    
+
+        /* Container Utama */
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: rgba(255, 255, 255, 0.25);
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        /* Judul di Pojok Kanan Atas */
+        .header-title {
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            letter-spacing: -1px;
+        }
+
+        /* Kotak Foto */
+        .photo-box {
+            width: 150px;
+            height: 150px;
+            background-color: #e0e0e0;
+            margin-top: 60px; /* Memberi ruang untuk judul */
+            margin-bottom: 25px;
+            border: 2px solid #3498db;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Detail Biodata */
+        .info-section {
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 12px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+
+        .info-item strong {
+            display: inline-block;
+            width: 150px;
+            color: #555;
+        }
+
+        /* Shortcut Social Media */
+        .social-links {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #3498db;
+        }
+
+        .social-links h3 {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: #2c3e50;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+            color: white;
+            font-size: 14px;
+        }
+
+        
+
+        .ig { background-color: #E1306C; }
+        .mail { background-color: #ea4335; }
+        .tt { background-color: #000000; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="header-title">MyData</h1>
+
+        <div class="photo-box">
+            <img src='thepotos.jpeg' alt="Foto Profil">
+        </div>
+
+        <div class="info-section">
+            <div class="info-item"><strong>Nama:</strong> Cannavaro Rasyid Maharis</div>
+            <div class="info-item"><strong>Tempat, Tgl Lahir:</strong> Nganjuk, 11 Maret 2010</div>
+            <div class="info-item"><strong>Alamat:</strong> Ds.Sidokare, Kec.Rejoso, Kab.Nganjuk</div>
+            <div class="info-item"><strong>Status:</strong> Siswa SMKN 1 Nganjuk</div>
+            <div class="info-item"><strong>No. Telepon:</strong> 0895-6057-88234</div>
+            <div class="info-item"><strong>Email:</strong> canavarorm@gmail.com</div>
+        </div>
+
+        <div class="social-links">
+            <h3>Sosial Media</h3>
+            <div class="btn-group">
+                <a href="https://instagram.com/oreep21" class="social-btn ig">Instagram</a>
+                <a href="https://www.threads.net/@oreep21" class="social-btn mail">Threads</a>
+                <a href="https://tiktok.com/@oreeppp1" class="social-btn tt">TikTok</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
